@@ -1,3 +1,5 @@
+This topic matters because it is necessary to know the workings of your PC the ins and outs of it. How to construct before you hack
+
 ### Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 
 If a processor speed is high, it can process data faster. If the applications use multiple threads simultaneously then more cores are viable in this situation. A computer needs around 6 cores. 
